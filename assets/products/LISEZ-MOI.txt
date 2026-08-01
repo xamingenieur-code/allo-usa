@@ -1,0 +1,11 @@
+Déposez ici les photos de vos produits (format .jpg ou .png).
+
+Exemple : si vous ajoutez une photo "airpods-1.jpg" dans ce dossier,
+indiquez-la dans assets/js/data.js comme ceci :
+
+    images: ["assets/products/airpods-1.jpg", "assets/products/airpods-2.jpg"],
+
+Tant qu'un produit n'a pas de photo (images: []), une belle image
+par défaut aux couleurs de la boutique est générée automatiquement.
+
+Conseil : des photos carrées (ex. 800 x 800 px) rendent le mieux.
