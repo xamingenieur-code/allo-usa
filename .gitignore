@@ -8,3 +8,6 @@ Desktop.ini
 .vscode/
 .idea/
 *.swp
+
+# Réglages locaux Claude Code (ne pas publier)
+.claude/
